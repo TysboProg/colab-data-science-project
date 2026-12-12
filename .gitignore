@@ -16,3 +16,5 @@ wheels/
 
 # Notebook outputs may contain data or credentials
 .ipynb_checkpoints/
+
+.idea
